@@ -13,7 +13,6 @@ I'm interested in software engineering, backend systems, cloud infrastructure, a
 
 ## Experience
 
-- **Incoming Consultant**, Pariveda Solutions — starting after graduation in 2027
 - **Systems Engineer Intern**, Universal Health Services — summer 2026
 - **IT Intern**, Healthcare Services Group — summer 2025
 
