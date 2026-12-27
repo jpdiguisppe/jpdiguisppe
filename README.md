@@ -1,8 +1,8 @@
 # JP DiGuiseppe
 
-Buidling personal interest projects, web and iOS apps, multiplayer games, and data pipelines.
+I build web and iOS applications, multiplayer games, and data pipelines, often inspired by my own interests.
 
-I'm a Computer Science major in Widener University's Honors College with a minor in Business Analytics. I graduate in May 2027.
+Computer Science student in Widener University's Honors College, minoring in Business Analytics and graduating in May 2027.
 
 ## Selected projects
 
@@ -21,3 +21,9 @@ Our team is studying how well image classifiers recognize AI-generated faces. I 
 ### [Home Run Legends](https://github.com/jpdiguisppe/HomeRunLegends-Showcase) · Roblox
 
 A multiplayer home run derby with timing and aiming mechanics. I built head-to-head matches where both hitters face the same ten pitches, with the longest home run breaking a tie. Career records, achievements, and XP carry over between sessions.
+
+## Tech Stack
+
+**Languages:** Java, Python, C, JavaScript, TypeScript, SQL, Swift  
+**Frameworks:** React, FastAPI, Node.js, SwiftUI, PyTorch  
+**Tools & Infrastructure:** PostgreSQL, Docker, Azure, Git, Linux
