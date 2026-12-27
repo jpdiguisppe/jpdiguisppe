@@ -18,7 +18,7 @@ Friends and families share daily puzzle scores in private groups called Dens. I 
 
 Our team is studying how well image classifiers recognize AI-generated faces. I handle dataset preparation and duplicate detection. I built reproducible train and test splits that keep duplicate images together so the model can't see the same image during training and evaluation.
 
-### Home Run Legends · Roblox
+### [Home Run Legends](https://github.com/jpdiguisppe/HomeRunLegends-Showcase) · Roblox
 
 A multiplayer home run derby with timing and aiming mechanics. I built head-to-head matches where both hitters face the same ten pitches, with the longest home run breaking a tie. Career records, achievements, and XP carry over between sessions.
 
