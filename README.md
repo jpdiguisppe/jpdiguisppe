@@ -1,8 +1,8 @@
 # JP DiGuiseppe
 
-I build web and iOS apps, multiplayer games, and data pipelines. A lot of my work starts with something I do every day, from comparing job listings to sharing puzzle scores with friends.
+Buidling personal interest projects, web and iOS apps, multiplayer games, and data pipelines.
 
-I'm a Computer Science major in Widener University's Honors College with a minor in Business Analytics. I graduate in May 2027. Outside of coding, I play NCAA baseball and train for triathlons.
+I'm a Computer Science major in Widener University's Honors College with a minor in Business Analytics. I graduate in May 2027.
 
 ## Selected projects
 
